@@ -1,14 +1,7 @@
 import { AboutSection, ContactSection, ProjectSection, SkillsSection } from "./components/InteractiveSections";
 import Navigation from "./components/Navigation";
-import SpaceAtmosphere from "./components/SpaceAtmosphere";
-
-function CodeIcon({ className = "h-5 w-5" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={className} aria-hidden="true">
-      <path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
+import GalaxyField from "./components/GalaxyField";
+import OrbitalCore from "./components/OrbitalCore";
 
 function ArrowIcon({ className = "h-4 w-4" }: { className?: string }) {
   return (
@@ -37,7 +30,7 @@ function LinkedinIcon() {
 export default function Home() {
   return (
     <div className="min-h-screen overflow-hidden bg-[#050816] text-slate-100">
-      <SpaceAtmosphere />
+      <GalaxyField />
       <Navigation />
 
       <main>
@@ -45,9 +38,6 @@ export default function Home() {
           <div className="nebula absolute left-[55%] top-[18%] h-96 w-96 rounded-full" aria-hidden="true" />
           <div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 lg:grid-cols-[1.15fr_.85fr]">
             <div>
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/5 px-4 py-2 font-mono text-xs text-cyan-200">
-                <span className="h-2 w-2 animate-pulse rounded-full bg-cyan-300 shadow-[0_0_12px_#67e8f9]" /> SYSTEM.STATUS: ONLINE
-              </div>
               <h1 className="max-w-3xl text-5xl font-semibold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-7xl">Kodla <span className="gradient-text">Evreni</span><br />İnşa Ediyorum.</h1>
               <p className="mt-7 max-w-xl text-lg leading-8 text-slate-400">Kullanıcı odaklı dijital deneyimler, dayanıklı sistemler ve akıllı otomasyonlar tasarlayan full-stack yazılımcı.</p>
               <div className="mt-9 flex flex-wrap gap-4">
@@ -55,7 +45,7 @@ export default function Home() {
                 <a href="#contact" className="rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white backdrop-blur transition hover:-translate-y-1 hover:border-violet-400/50 hover:bg-violet-400/10">İletişime Geç</a>
               </div>
             </div>
-            <div className="relative hidden justify-center lg:flex" aria-hidden="true"><div className="orbit-shell"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="core"><CodeIcon className="h-16 w-16" /></div></div></div>
+            <div className="relative hidden justify-center lg:flex"><OrbitalCore /></div>
           </div>
         </section>
 
@@ -68,7 +58,7 @@ export default function Home() {
 
       <footer className="border-t border-white/10 px-6 py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 sm:flex-row">
-          <p className="font-mono text-xs text-slate-500">© 2026 dev.orbit — Built beyond the atmosphere.</p>
+          <p className="font-mono text-xs text-slate-500">© 2026 dev.orbit</p>
           <div className="flex gap-3"><a href="#" aria-label="GitHub" className="footer-icon"><GithubIcon /></a><a href="#" aria-label="LinkedIn" className="footer-icon"><LinkedinIcon /></a></div>
         </div>
       </footer>
